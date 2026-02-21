@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<botiga_videojocs>
+
+  <videojoc Id="VJ001" Any="2020"> 
+
+      <Titol >The Last Of Us Part II</Titol>
+      <Desenvolupador>Naughty Dog</Desenvolupador>
+      <Genere>Acció</Genere>
+      
+      <Plataforma Tipus="PlayStation">
+        <Stock>15</Stock>
+        <Etiquetes>
+          <Etiqueta>survival</Etiqueta>
+          <Etiqueta>zombies</Etiqueta>
+          <Etiqueta>drama</Etiqueta>
+        </Etiquetes>
+      </Plataforma>
+    
+  </videojoc>
+  
+  <videojoc Id="VJ002" Any="2017"> 
+  
+    <Titol >The Legend Of Zelda</Titol>
+    <Desenvolupador>Nintendo</Desenvolupador>
+    <Genere>Aventura</Genere>
+      
+    <Plataforma Tipus="Nintendo Switch">
+      <Stock>8</Stock>
+      <Etiquetes>
+        <Etiqueta>open-world</Etiqueta>
+        <Etiqueta>fantasia</Etiqueta>
+        <Etiqueta>puzzles</Etiqueta>
+      </Etiquetes>
+    </Plataforma>
+  </videojoc>
+  
+</botiga_videojocs>

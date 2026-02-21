@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+
+    <title>Noticias de Cine</title>
+    <link>https://www.chiquinews.com/</link>
+    <description>Últimas noticias y novedades del mundo del cine</description>
+    <language>es-ES</language>
+    <lastBuildDate>Tue, 06 Jan 2026 22:25:00 +0000</lastBuildDate>
+    <category domain="seccion">Remakes;Estrenos</category>
+
+    <item>
+
+      <title>Posible remake de la famosa pelicula "Home Alone" de 1990</title>
+      <link>https://www.chiquicine.com/noticias/remake-home-alone</link>
+      <description>
+      La famosa pelicula navideña "Home Alone" la cual trata de un niño llamado Kevin McCallister
+      el cual se queda solo en casa y vive una experiencia peligrosa pero a su vez divertida debido
+      a ese humor y diversion que hacen que esta pelicula sea una de las clasicas en fechas navideñas
+      presenta un posible remake en 2026, esto ha sido filtrado por uno de los antiguos gionistas 
+      de dicha pelicula el cual nos dejo sin querer un indicio de que podriamos recibir el titulo de "Home alone"
+      de nuevo en los titulares del cine posiblemente para finales de este año como regalo de navidad.
+      </description>
+      <author>kechiquitogo@exercici3.com (Kevin Chqiquito)</author>
+      <canal>ioc.edu</canal>
+      <pubDate>Dilluns, 05 Gener 2026 20:00:00 +0000</pubDate>
+      <guid isPermaLink="false">chiquinews-20260105-001</guid>
+    </item>
+
+  </channel>
+</rss>

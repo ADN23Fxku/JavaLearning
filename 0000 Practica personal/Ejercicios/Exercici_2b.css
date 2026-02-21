@@ -1,0 +1,36 @@
+#Trasfondo{
+    background-color: rgb(130, 130, 130);
+    color: rgb(0, 0, 0);
+}
+
+.Videojoc{
+    background-color: rgb(255, 255, 255);
+    font-family: system-ui;
+    width: 100ch;
+    padding-left: 15px;
+    margin-left: 10px;
+    padding-bottom: 30px;
+    border-radius: 5px;
+}
+
+h1{
+    font-family: sans-serif;
+}
+
+h2{
+    padding-top: 10px;
+}
+
+.Etiquetas{
+    display: flex;
+    gap: 6px;
+}
+.Etiqueta{
+    background-color: aqua; 
+    padding: 4px 10px;
+    border-radius: 5px;
+}
+
+.Contingut{
+    line-height: 10px;
+}

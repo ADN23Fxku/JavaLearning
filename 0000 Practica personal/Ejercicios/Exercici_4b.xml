@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="Exercici_4.xsl"?>
+
+    <restaurants>
+    
+        <restaurant ref="2025/01" estrelles_michelin="12">
+            <nom>El Celler de Can Roca</nom>
+            <cuina>Catalana</cuina>
+            <ciutat>Girona</ciutat>
+            <preu_mitja>180€</preu_mitja>
+        </restaurant>
+        
+        <restaurant ref="2025/02" estrelles_michelin="11">
+            <nom>Disfrutar</nom>
+            <cuina>Innovadora</cuina>
+            <ciutat>Barcelona</ciutat>
+            <preu_mitja>150€</preu_mitja>
+        </restaurant>
+        
+        <restaurant ref="2025/03" estrelles_michelin="09">
+            <nom>Cal Pep</nom>
+            <cuina>Marisc</cuina>
+            <ciutat>Barcelona</ciutat>
+            <preu_mitja>45€</preu_mitja>
+        </restaurant>
+        
+    </restaurants>
+
